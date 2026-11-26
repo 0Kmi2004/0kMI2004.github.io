@@ -34,6 +34,12 @@
     scale: 1.05;
 }
 
+.proyecto-card span {
+    scale: .85;
+    color: rgb(216, 216, 216);
+    font-style: italic;
+}
+
 .proyecto-img {
     display: flex;
     border-top-left-radius: 40px;
